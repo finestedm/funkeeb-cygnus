@@ -24,6 +24,28 @@ copy of the hardware definition.
 Each branch builds its own firmware package. Before downloading the files,
 make sure you select a GitHub Actions run from the correct branch.
 
+## Keymaps / Mapy klawiszy
+
+The diagrams show all layers; the smaller text shows the hold action. A dot
+means the binding is transparent and falls through to the lower layer.
+
+Mapy pokazują wszystkie warstwy; mniejszy napis oznacza przytrzymanie.
+Kropka oznacza przejście do przypisania z niższej warstwy.
+
+<details>
+<summary>Main — QWERTY (4 layers / warstwy)</summary>
+
+![Cygnus main QWERTY keymap](cygnus-main.svg)
+
+</details>
+
+<details>
+<summary>Personal — Colemak (8 layers / warstw)</summary>
+
+![Cygnus personal Colemak keymap](cygnus-personal.svg)
+
+</details>
+
 ## Downloading the firmware
 
 1. Open the **Actions** tab in this repository.
